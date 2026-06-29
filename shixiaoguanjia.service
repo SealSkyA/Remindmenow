@@ -1,0 +1,17 @@
+[Unit]
+Description=时效管家 - 个人效率管理工具
+After=network.target mysql.service
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/home/shixiaoguanli/workspace/backend
+Environment=PATH=/home/shixiaoguanli/workspace/venv/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/home/shixiaoguanli/workspace/venv/bin/python -m uvicorn src.main:app --host 0.0.0.0 --port 8000
+Restart=always
+RestartSec=5
+StandardOutput=append:/home/shixiaoguanli/workspace/server.log
+StandardError=append:/home/shixiaoguanli/workspace/server.log
+
+[Install]
+WantedBy=multi-user.target

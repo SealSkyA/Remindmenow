@@ -174,3 +174,6 @@
 *.lz
 *.lzma
 *.iso
+*.db
+**/.env.production
+**/.env.development

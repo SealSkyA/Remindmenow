@@ -1,0 +1,98 @@
+html, body { height: 100%; margin: 0; padding: 0; overflow: hidden; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+#app { height: 100%; overflow: hidden; }
+
+/* Element Plus 全局圆角 */
+:root {
+  --el-border-radius-base: 10px;
+  --el-border-radius-small: 6px;
+}
+
+/* 状态标签去掉边框 */
+.el-tag--dark { border-color: transparent !important; }
+
+/* 移动端触摸优化 */
+@media (max-width: 767px) {
+  html, body {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+    touch-action: manipulation;
+  }
+  input, textarea, [contenteditable] {
+    -webkit-user-select: text;
+    user-select: text;
+  }
+}
+
+/* 日期选择器图标与文字不重叠 */
+.el-date-editor .el-input__prefix {
+  flex-shrink: 0;
+}
+.el-date-editor .el-input__inner {
+  padding-left: 30px !important;
+}
+
+/* 日期选择器移动端适配 */
+@media (max-width: 767px) {
+  .el-picker__popper {
+    max-height: 75vh !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+  }
+  .el-date-picker.has-time {
+    min-width: 0;
+    width: auto !important;
+  }
+  .el-date-picker.has-time .el-picker-panel__body {
+    min-width: 0;
+  }
+  .el-date-picker.has-time .el-date-picker__editor-wrap,
+  .el-date-picker.has-time .el-date-table {
+    width: auto;
+  }
+  .el-date-picker.has-time .el-time-panel {
+    width: auto;
+    min-width: 120px;
+  }
+  .el-time-spinner__wrapper {
+    max-height: none;
+    overflow-y: visible;
+  }
+  .el-time-spinner__item {
+    height: 26px;
+    line-height: 26px;
+    font-size: 12px;
+  }
+  .el-time-spinner__item {
+    height: 26px;
+    line-height: 26px;
+    font-size: 12px;
+  }
+  .el-picker-panel__footer {
+    position: sticky;
+    bottom: 0;
+    background: #fff;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding: 4px 8px;
+  }
+  .el-picker-panel__footer .el-button {
+    flex: 1;
+    max-width: 120px;
+  }
+  .el-time-panel__footer {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+  }
+  .el-time-panel__footer .el-button {
+    flex: 1;
+    max-width: 100px;
+  }
+  .el-date-picker.has-time {
+    min-width: 0;
+  }
+}
